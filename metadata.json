@@ -1,0 +1,5 @@
+{
+  "name": "EcoRoute Planner",
+  "description": "An intelligent route planner that calculates optimal fuel stops and costs for long-distance trips across the USA using OSRM and Gemini.",
+  "requestFramePermissions": []
+}
